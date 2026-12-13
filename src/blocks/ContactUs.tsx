@@ -176,11 +176,19 @@ const ContactUs = () => {
               type="checkbox"
               checked={agreedToSms}
               onChange={e => setAgreedToSms(e.target.checked)}
-              required
               className="mt-0.5 h-3.5 w-3.5 shrink-0 accent-(--color-primary)"
             />
             <span>
-              I agree to receive SMS messages from SMS Champion about my account, services, and promotional offers. Reply STOP to opt out. Reply HELP for help. Message and data rates may apply. Message frequency may vary. See our{' '}
+              I agree to receive recurring marketing texts from Union Marketing Realty Inc. about new home releases, open houses and broker events at the mobile number provided. Up to 4 marketing messages per month. Message and data rates may apply. Reply STOP to opt out or HELP for help. Consent is optional and is not a condition of purchase, registration or inquiry. See our{' '}
+              <a
+                href="/terms"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-(--color-primary) hover:text-white transition-colors duration-300 underline"
+              >
+                SMS Terms and Conditions
+              </a>
+              {' '}and{' '}
               <a
                 href="/privacy"
                 target="_blank"

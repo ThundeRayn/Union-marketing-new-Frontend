@@ -3,7 +3,7 @@ import BackToHome from '@/components/BackToHome'
 const SECTIONS: { heading: string; body: string }[] = [
   {
     heading: '',
-    body: `SMS Champion / UNION MARKETING REALTY INC. ("we," "us," or "our") respects your privacy and is committed to protecting the personal information you provide when using our website, services, and communications.
+    body: `UNION MARKETING REALTY INC. ("we," "us," or "our") respects your privacy and is committed to protecting the personal information you provide when using our website, services, and communications.
 
 This Privacy Policy explains what information we collect, how we use it, how we protect it, and how you can contact us regarding your information.`,
   },
